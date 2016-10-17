@@ -1,4 +1,4 @@
-main page: https://github.com/google/openrtb.wiki.git
+main page: https://github.com/google/openrtb/wiki
 
 OpenRTB Core
 
